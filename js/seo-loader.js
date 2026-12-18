@@ -57,7 +57,10 @@
         }
 
         // Canonical URL
-        if (seo.canonical) {
+        // Only a page-specific canonical may override the automatic one (never the homepage fallback)
+        var pageSeo = content.seo[pageId];
+        if (pageSeo && pageSeo.canonical && !window.__langPrefix) {
+            seo = Object.assign({}, seo, { canonical: pageSeo.canonical });
             var link = document.querySelector('link[rel="canonical"]');
             if (!link) {
                 link = document.createElement('link');
@@ -71,7 +74,7 @@
         if (seo.title) setOGTag('og:title', seo.title);
         if (seo.description) setOGTag('og:description', seo.description);
         if (seo.ogImage) setOGTag('og:image', seo.ogImage);
-        setOGTag('og:url', window.location.href);
+        setOGTag('og:url', window.__canonicalUrl || window.location.href);
         setOGTag('og:type', 'website');
     }
 

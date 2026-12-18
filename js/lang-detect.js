@@ -79,4 +79,52 @@
         }
         return '/' + newLang + (path === '/' ? '' : path);
     };
+
+    /**
+     * SEO: self-referencing canonical + hreflang alternates.
+     * Prevents "Duplicate without user-selected canonical" in Search Console
+     * (www vs non-www, .html vs clean URL, /index, trailing slash, tracking params,
+     * and /en|/ru|... language versions sharing the same HTML).
+     */
+    (function() {
+        var ORIGIN = 'https://www.girisimmak.com';
+        var LANGS = ['tr', 'en', 'ru', 'ar', 'fr', 'pt', 'es'];
+        var p = window.location.pathname;
+        if (/\/(admin|404)(\.html)?$/.test(p)) return;
+
+        var m = p.match(/^\/(en|ru|ar|fr|pt|es)(?=\/|$)/);
+        var curLang = m ? m[1] : 'tr';
+        var base = m ? p.slice(m[0].length) : p;
+        base = base.replace(/\.html$/, '').replace(/\/index$/, '/').replace(/\/+$/, '');
+        if (base === '') base = '/';
+
+        // Only keep query params that select different content (dynamic pages)
+        var qs = '';
+        if (/\/(category|new-product)$/.test(base)) {
+            var id = new URLSearchParams(window.location.search).get('id');
+            if (id) qs = '?id=' + encodeURIComponent(id);
+        }
+
+        function urlFor(lang) {
+            var path = lang === 'tr' ? base : '/' + lang + (base === '/' ? '' : base);
+            return ORIGIN + path + qs;
+        }
+
+        function setLink(rel, href, hreflang) {
+            var sel = 'link[rel="' + rel + '"]' + (hreflang ? '[hreflang="' + hreflang + '"]' : '');
+            var el = document.head.querySelector(sel);
+            if (!el) {
+                el = document.createElement('link');
+                el.rel = rel;
+                if (hreflang) el.hreflang = hreflang;
+                document.head.appendChild(el);
+            }
+            el.href = href;
+        }
+
+        window.__canonicalUrl = urlFor(curLang);
+        setLink('canonical', window.__canonicalUrl);
+        for (var i = 0; i < LANGS.length; i++) setLink('alternate', urlFor(LANGS[i]), LANGS[i]);
+        setLink('alternate', urlFor('tr'), 'x-default');
+    })();
 })();

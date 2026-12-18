@@ -76,12 +76,12 @@
     }
   ],
   "rewrites": [
-    { "source": "/en", "destination": "/index.html" },
-    { "source": "/ru", "destination": "/index.html" },
-    { "source": "/ar", "destination": "/index.html" },
-    { "source": "/fr", "destination": "/index.html" },
-    { "source": "/pt", "destination": "/index.html" },
-    { "source": "/es", "destination": "/index.html" },
+    { "source": "/en", "destination": "/" },
+    { "source": "/ru", "destination": "/" },
+    { "source": "/ar", "destination": "/" },
+    { "source": "/fr", "destination": "/" },
+    { "source": "/pt", "destination": "/" },
+    { "source": "/es", "destination": "/" },
     { "source": "/en/:path*", "destination": "/:path*" },
     { "source": "/ru/:path*", "destination": "/:path*" },
     { "source": "/ar/:path*", "destination": "/:path*" },

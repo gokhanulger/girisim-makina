@@ -9,160 +9,187 @@
 
   <!-- Blog -->
   <url>
-    <loc>https://www.girisimmak.com/blog.html</loc>
+    <loc>https://www.girisimmak.com/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- İnsan Kaynakları -->
   <url>
-    <loc>https://www.girisimmak.com/hr.html</loc>
+    <loc>https://www.girisimmak.com/hr</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Paketleme Seçim Sayfaları -->
   <url>
-    <loc>https://www.girisimmak.com/packaging-by-type.html</loc>
+    <loc>https://www.girisimmak.com/packaging-by-type</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/packaging-by-product.html</loc>
+    <loc>https://www.girisimmak.com/packaging-by-product</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Ürün Kategori Sayfaları -->
   <url>
-    <loc>https://www.girisimmak.com/products/wafer.html</loc>
+    <loc>https://www.girisimmak.com/products/wafer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/cereal-bar.html</loc>
+    <loc>https://www.girisimmak.com/products/cereal-bar</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/protein-bar.html</loc>
+    <loc>https://www.girisimmak.com/products/protein-bar</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/coconut-bar.html</loc>
+    <loc>https://www.girisimmak.com/products/coconut-bar</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/biscuit-sandwiching.html</loc>
+    <loc>https://www.girisimmak.com/products/biscuit-sandwiching</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/cookie-capping.html</loc>
+    <loc>https://www.girisimmak.com/products/cookie-capping</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/chocolate-coating.html</loc>
+    <loc>https://www.girisimmak.com/products/chocolate-coating</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/chocolate-cooling.html</loc>
+    <loc>https://www.girisimmak.com/products/chocolate-cooling</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/chocolate-preparation.html</loc>
+    <loc>https://www.girisimmak.com/products/chocolate-preparation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/filling-machines.html</loc>
+    <loc>https://www.girisimmak.com/products/filling-machines</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/halvah.html</loc>
+    <loc>https://www.girisimmak.com/products/halvah</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/sugar-mill.html</loc>
+    <loc>https://www.girisimmak.com/products/sugar-mill</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flow-pack.html</loc>
+    <loc>https://www.girisimmak.com/products/flow-pack</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/overwrapping.html</loc>
+    <loc>https://www.girisimmak.com/products/overwrapping</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/thermoform.html</loc>
+    <loc>https://www.girisimmak.com/products/thermoform</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/vffs.html</loc>
+    <loc>https://www.girisimmak.com/products/vffs</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Flowpack Model Sayfaları -->
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-1000.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-1000</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-1000-cw.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-1000-cw</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-1000-bms.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-1000-bms</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-2000.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-2000</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-3000.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-3000</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-4000.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-4000</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-5000.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-5000</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-5000-bms.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-5000-bms</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/flm-hs-500.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/flm-hs-500</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.girisimmak.com/products/flowpack/bpm-1000.html</loc>
+    <loc>https://www.girisimmak.com/products/flowpack/bpm-1000</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Makine Kategori Sayfaları -->
+  <url>
+    <loc>https://www.girisimmak.com/machines/production-lines</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.girisimmak.com/machines/biscuit-chocolate</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.girisimmak.com/machines/horizontal-packaging</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.girisimmak.com/machines/vertical-packaging</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.girisimmak.com/machines/filling-auxiliary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
