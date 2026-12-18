@@ -26,3 +26,9 @@ node_modules/
 # Editor configs
 .vscode/
 .idea/
+
+# Local-only folders (not part of the site)
+fuar_baski/
+girisim_cold_email/
+venv/
+*.doc
